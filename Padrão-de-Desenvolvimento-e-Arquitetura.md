@@ -23,6 +23,20 @@ Outra proposta é que o desenvolvimento seja guiado ao contrato, por via do TDD,
 
 ## Sobre a Arquitetura
 
-Por que Clean Architecture? Optamos por utilizar a Arquitetura Limpa principalmente para quebrar a necessidade de termos um BackEnd pronto. A ideia é que as frentes consigam se desenvolver de forma independente utilizando o TDD e o desenvolvimento baseado em contratos. Assim a equipe Mobile poderá seguir seu desenvolvimento de forma independente das camadas, sem necessariamente já termos o design das telas definida.
+Por que Clean Architecture? Optamos por utilizar a Arquitetura Limpa principalmente para quebrar a necessidade de termos um BackEnd pronto. A ideia é que as frentes consigam se desenvolver de forma independente utilizando o TDD e o desenvolvimento baseado em contratos. Assim a equipe Mobile poderá seguir seu desenvolvimento de forma independente das camadas, sem necessariamente já termos o design das telas definidas.
+
+O intuito desse tópico e dessa documentação em geral, não é ensinar a Clean Architecture, mas sim mostrar alguns padrões e referências, dicas.
+
+Abaixo você pode observar a estrutura de pastas de um projeto utilizando a Clean Architecture:
+
+![image](https://user-images.githubusercontent.com/43052397/183251826-4c8ae746-39ca-4303-941b-06998659f7ce.png)
+
+Se pararmos para observar, você pode ver as camadas de **Domain**, **Data**, **Infra** e **Presentation**. Além dos seus useCases etc.
+
+Caso você queira se aprofundar aos detalhes da utilização da Clean Architecture, como implementação, padrões etc. Eu recomendo esses dois projetos:
+
+* [AnimeApp](https://github.com/MarlonBeloMarques/animeApp-tdd-cleanArch)
+* [PlanSelfApp](https://github.com/MarlonBeloMarques/PlanSelfApp)
+
 
 
