@@ -33,6 +33,12 @@ Abaixo você pode observar a estrutura de pastas de um projeto utilizando a Clea
 
 Se pararmos para observar, você pode ver as camadas de **Domain**, **Data**, **Infra** e **Presentation**. Além dos seus useCases etc.
 
+Aproveitando que estamos falando de Arquitetura, a organização dos nossos **testes** não devem ser diferente. E não devem ser diferente mesmo, a organização dos testes unitários devem ser dividídas conforme as pastas da Arquitetura, segue exemplo:
+
+<img width="428" alt="Arquitetura de Testes" src="https://user-images.githubusercontent.com/43052397/183265837-ab2dc4c8-5c6a-4905-847e-b54bec7b3720.png">
+
+Para mais detalhes sobre testes unitários, recomendo ver a documentação sobre padrões de testes automatizados.
+
 Caso você queira se aprofundar aos detalhes da utilização da Clean Architecture, como implementação, padrões etc. Eu recomendo esses dois projetos:
 
 * [AnimeApp](https://github.com/MarlonBeloMarques/animeApp-tdd-cleanArch)
