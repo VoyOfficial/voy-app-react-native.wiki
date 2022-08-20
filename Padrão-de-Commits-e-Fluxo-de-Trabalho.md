@@ -10,7 +10,11 @@ Essa documentação tem como intuito lhe orientar sobre o fluxo de trabalho que 
 
 Muitas empresas costumam utilizar o fluxo de trabalho Gitflow e nós também vamos. A proposta é que a equipe consiga atuar em suas demandas de tal forma que não ocorra conflitos entre as mesmas.
 
-De forma resumida, a branch **main** é a nossa branch de produção enquanto a **develop** é a que está em processo de desenvolvimento. Mas para que cada um consiga andar com as suas branchs esepecíficas, teremos as branchs de **feature** que sempre nascerão de develop. Segue imagem abaixo que ilustra a proposta do Gitflow.
+De forma resumida, a branch **main** é a nossa branch de produção enquanto a **develop** é a que está em processo de desenvolvimento. Mas para que cada um consiga andar com as suas branchs específicas, teremos as branchs de **feature** que sempre nascerão de develop. Segue imagem abaixo que ilustra a proposta do Gitflow.
+
+Antes, somente se atente ao padrão que utilizaremos para criar nossas branchs de **feature**, deve-se seguir o padrão: ***camada/funcionalidade***.
+
+- Ex: **domain/signUp**, **data/login**
 
 ![image](https://user-images.githubusercontent.com/43052397/182693475-83438eb4-11f6-4e78-aabd-4fa87d057d7f.png)
 
